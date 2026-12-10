@@ -1,0 +1,10 @@
+# dependencias de Composer (se instalan con "composer install")
+/vendor/
+
+# datos privados (usuario y clave de MongoDB Atlas)
+.env
+
+# archivos temporales
+*.log
+.DS_Store
+Thumbs.db

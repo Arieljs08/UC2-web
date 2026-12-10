@@ -1,0 +1,16 @@
+{
+    "name": "espe/helpdesk",
+    "description": "Mesa de Ayuda (HelpDesk) y gestion de tickets TI con SLA y codigo QR - ESPE, Aplicacion de Tecnologias Web",
+    "type": "project",
+    "require": {
+        "php": ">=8.2",
+        "ext-mongodb": "*",
+        "dompdf/dompdf": "^3.1",
+        "endroid/qr-code": "^6.3",
+        "mongodb/mongodb": "^2.4",
+        "vlucas/phpdotenv": "^5.8"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

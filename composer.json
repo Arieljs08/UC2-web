@@ -7,7 +7,7 @@
         "ext-mongodb": "*",
         "dompdf/dompdf": "^3.1",
         "endroid/qr-code": "^6.3",
-        "mongodb/mongodb": "^2.4",
+        "mongodb/mongodb": "^2.5",
         "vlucas/phpdotenv": "^5.8"
     },
     "config": {

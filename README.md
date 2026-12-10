@@ -8,10 +8,10 @@ Proyecto de la asignatura **Aplicacion de Tecnologias Web** (NRC 36635), ESPE.
 
 ## Integrantes
 
-| Integrante | Modulos |
-| --- | --- |
+| Integrante   | Modulos                                                                           |
+| ------------ | --------------------------------------------------------------------------------- |
 | Ariel Juarez | Arranque, A (autenticacion y roles), B (activos y QR), C (lectura QR con celular) |
-| _(companero)_ | D (tickets y SLA), E (dashboard y acta PDF) |
+| Daniel       | D (tickets y SLA), E (dashboard y acta PDF)                                       |
 
 ## Tecnologias
 
@@ -27,7 +27,7 @@ Proyecto de la asignatura **Aplicacion de Tecnologias Web** (NRC 36635), ESPE.
    git clone <url-del-repositorio> helpdesk
    ```
 2. **Extension de MongoDB para PHP**
-   - Ver la version con `php -v` (XAMPP usa la version *Thread Safe*).
+   - Ver la version con `php -v` (XAMPP usa la version _Thread Safe_).
    - Descargar `php_mongodb.dll` de https://pecl.php.net/package/mongodb (TS x64, misma version de PHP).
    - Copiarla a `C:\xampp\php\ext` y agregar `extension=mongodb` en `C:\xampp\php\php.ini`.
    - Reiniciar Apache y comprobar con `php -m | findstr mongodb`.
@@ -54,8 +54,8 @@ helpdesk/
 
 ## Endpoints
 
-| Metodo y ruta | Descripcion |
-| --- | --- |
+| Metodo y ruta         | Descripcion                  |
+| --------------------- | ---------------------------- |
 | `GET /api/estado.php` | Prueba de conexion a MongoDB |
 
 _(se completa con cada modulo)_

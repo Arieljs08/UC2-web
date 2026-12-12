@@ -1,0 +1,22 @@
+/* colores institucionales ESPE */
+:root {
+    --espe-verde: #00703c;
+    --espe-verde-oscuro: #005a2b;
+}
+
+body { background: #f3f5f4; }
+
+.btn-espe { background: var(--espe-verde); border-color: var(--espe-verde); color: #fff; }
+.btn-espe:hover { background: var(--espe-verde-oscuro); border-color: var(--espe-verde-oscuro); color: #fff; }
+
+.bg-espe { background: var(--espe-verde) !important; }
+.text-espe { color: var(--espe-verde) !important; }
+
+/* pantalla de login */
+.login-fondo { min-height: 100vh; background: linear-gradient(135deg, var(--espe-verde-oscuro), #0b3d24); }
+.login-tarjeta { max-width: 400px; width: 100%; border: 0; border-radius: 14px; }
+
+/* tarjetas de modulos en el panel */
+.modulo { border: 0; border-radius: 12px; transition: transform .15s; }
+.modulo:hover { transform: translateY(-3px); }
+.modulo .icono { font-size: 2rem; color: var(--espe-verde); }

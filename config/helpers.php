@@ -58,3 +58,21 @@ function exigir_rol(string $rol): array
     }
     return $usuario;
 }
+
+/**
+ * Convierte los tipos de MongoDB a valores simples para el JSON:
+ * ObjectId -> texto, UTCDateTime -> fecha ISO (hora de Ecuador).
+ */
+function limpiar_bson($valor)
+{
+    if ($valor instanceof MongoDB\BSON\ObjectId) {
+        return (string) $valor;
+    }
+    if ($valor instanceof MongoDB\BSON\UTCDateTime) {
+        return $valor->toDateTime()->setTimezone(new DateTimeZone(date_default_timezone_get()))->format('c');
+    }
+    if (is_array($valor)) {
+        return array_map('limpiar_bson', $valor);
+    }
+    return $valor;
+}

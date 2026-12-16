@@ -1,0 +1,82 @@
+[
+    {
+        "_id": {
+            "$oid": "6b1d9ce6093482db6b21824b"
+        },
+        "email": "admin@espe.edu.ec",
+        "activo": true,
+        "cargo": "Administrador",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797102822163"
+            }
+        },
+        "nombre": "Administrador General",
+        "password": "$2y$12$KV1hbWYUC8kcTL85USxaRuQA/o.11ZsT8kbHS5R11m64.7SyCE6Y2",
+        "rol": "admin"
+    },
+    {
+        "_id": {
+            "$oid": "6b1d9ce6093482db6b21824c"
+        },
+        "email": "jperez@espe.edu.ec",
+        "activo": true,
+        "cargo": "Tecnico",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797102822582"
+            }
+        },
+        "nombre": "Juan Perez",
+        "password": "$2y$12$xKH.A5p5lQ9I5Pzcky/xLuBuLXGouy4osMQiGu.x2EABfFrQ.6J9i",
+        "rol": "admin"
+    },
+    {
+        "_id": {
+            "$oid": "6b1d9ce6093482db6b21824d"
+        },
+        "email": "mlopez@espe.edu.ec",
+        "activo": true,
+        "cargo": "Tecnico",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797102822924"
+            }
+        },
+        "nombre": "Maria Lopez",
+        "password": "$2y$12$isr4tROhVoyDpC9nt4CLBeHqmxVb4yNGSVvx65XKi/gWX.pWEiQY2",
+        "rol": "admin"
+    },
+    {
+        "_id": {
+            "$oid": "6b1d9ce7093482db6b21824e"
+        },
+        "email": "atorres@espe.edu.ec",
+        "activo": true,
+        "cargo": "Docente",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797102823274"
+            }
+        },
+        "nombre": "Ana Torres",
+        "password": "$2y$12$9Q24evuLkfnDnjruqXQ1i./zOZCv4mveC8moabSm1PCPMx3NcC1yu",
+        "rol": "usuario"
+    },
+    {
+        "_id": {
+            "$oid": "6b1d9ce7093482db6b21824f"
+        },
+        "email": "cruiz@espe.edu.ec",
+        "activo": true,
+        "cargo": "Estudiante",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797102823614"
+            }
+        },
+        "nombre": "Carlos Ruiz",
+        "password": "$2y$12$shEIF0I0ROj9WijGLs5GruKMaCB1EWmzZn0M77c.of4rzwdi2ikyG",
+        "rol": "usuario"
+    }
+]

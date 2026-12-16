@@ -1,0 +1,1224 @@
+[
+    {
+        "_id": {
+            "$oid": "6b20bb007f43492f6f05c612"
+        },
+        "numero": "TCK-0001",
+        "activo_codigo": "ACT-LAB01-045",
+        "titulo": "No enciende la pantalla",
+        "descripcion": "El equipo no da imagen; el LED de encendido si se ilumina.",
+        "prioridad": "Alta",
+        "estado": "Abierto",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824e"
+        },
+        "tecnico_id": null,
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797303523848"
+            }
+        },
+        "sla_horas": 4,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797317923848"
+            }
+        },
+        "resuelto_en": null,
+        "comentarios": [
+            {
+                "autor": "Usuario Final",
+                "texto": "Se reporta la falla descrita; el equipo no funciona con normalidad.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797303523848"
+                    }
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797303523000"
+                    }
+                },
+                "por": "Usuario Final"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb007f43492f6f05c613"
+        },
+        "numero": "TCK-0002",
+        "activo_codigo": "ACT-LAB01-046",
+        "titulo": "Teclado no responde",
+        "descripcion": "Varias teclas no registran pulsacion (espacio, enter, e).",
+        "prioridad": "Media",
+        "estado": "Abierto",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824f"
+        },
+        "tecnico_id": null,
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797289123848"
+            }
+        },
+        "sla_horas": 12,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797332323848"
+            }
+        },
+        "resuelto_en": null,
+        "comentarios": [
+            {
+                "autor": "Usuario Final",
+                "texto": "Se reporta la falla descrita; el equipo no funciona con normalidad.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797289123848"
+                    }
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797289123000"
+                    }
+                },
+                "por": "Usuario Final"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb007f43492f6f05c614"
+        },
+        "numero": "TCK-0003",
+        "activo_codigo": "ACT-LAB02-012",
+        "titulo": "Se apaga solo",
+        "descripcion": "Se apaga de forma aleatoria a los pocos minutos de uso.",
+        "prioridad": "Baja",
+        "estado": "Abierto",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824e"
+        },
+        "tecnico_id": null,
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797199123848"
+            }
+        },
+        "sla_horas": 24,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797285523848"
+            }
+        },
+        "resuelto_en": null,
+        "comentarios": [],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797199123000"
+                    }
+                },
+                "por": "Usuario Final"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb007f43492f6f05c615"
+        },
+        "numero": "TCK-0004",
+        "activo_codigo": "ACT-LAB02-013",
+        "titulo": "No reconoce el mouse",
+        "descripcion": "El mouse USB no es detectado en ningun puerto.",
+        "prioridad": "Alta",
+        "estado": "Abierto",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824f"
+        },
+        "tecnico_id": null,
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797296323848"
+            }
+        },
+        "sla_horas": 4,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797310723848"
+            }
+        },
+        "resuelto_en": null,
+        "comentarios": [
+            {
+                "autor": "Usuario Final",
+                "texto": "Se reporta la falla descrita; el equipo no funciona con normalidad.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797296323848"
+                    }
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797296323000"
+                    }
+                },
+                "por": "Usuario Final"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb017f43492f6f05c616"
+        },
+        "numero": "TCK-0005",
+        "activo_codigo": "ACT-AULA1-007",
+        "titulo": "Proyector sin imagen",
+        "descripcion": "El proyector enciende pero no muestra la señal de la computadora.",
+        "prioridad": "Crítica",
+        "estado": "En Proceso",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824e"
+        },
+        "tecnico_id": {
+            "$oid": "6b1d9ce6093482db6b21824c"
+        },
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797301723848"
+            }
+        },
+        "sla_horas": 2,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797308923848"
+            }
+        },
+        "resuelto_en": null,
+        "comentarios": [
+            {
+                "autor": "Usuario Final",
+                "texto": "Se reporta la falla descrita; el equipo no funciona con normalidad.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797301723848"
+                    }
+                }
+            },
+            {
+                "autor": "Tecnico",
+                "texto": "En revision. Se realizan pruebas de diagnostico del componente afectado.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797305323848"
+                    }
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797301723000"
+                    }
+                },
+                "por": "Usuario Final"
+            },
+            {
+                "estado": "En Proceso",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797307124000"
+                    }
+                },
+                "por": "Tecnico"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb017f43492f6f05c617"
+        },
+        "numero": "TCK-0006",
+        "activo_codigo": "ACT-AULA2-003",
+        "titulo": "Internet intermitente",
+        "descripcion": "La conexion se corta cada pocos minutos en el aula.",
+        "prioridad": "Media",
+        "estado": "En Proceso",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824f"
+        },
+        "tecnico_id": {
+            "$oid": "6b1d9ce6093482db6b21824d"
+        },
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797256723848"
+            }
+        },
+        "sla_horas": 12,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797299923848"
+            }
+        },
+        "resuelto_en": null,
+        "comentarios": [],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797256723000"
+                    }
+                },
+                "por": "Usuario Final"
+            },
+            {
+                "estado": "En Proceso",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797307124000"
+                    }
+                },
+                "por": "Tecnico"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb017f43492f6f05c618"
+        },
+        "numero": "TCK-0007",
+        "activo_codigo": "ACT-ADM-021",
+        "titulo": "Impresora atascada",
+        "descripcion": "Atasco de papel recurrente; no completa los trabajos de impresion.",
+        "prioridad": "Alta",
+        "estado": "En Proceso",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824e"
+        },
+        "tecnico_id": {
+            "$oid": "6b1d9ce6093482db6b21824c"
+        },
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797294523848"
+            }
+        },
+        "sla_horas": 4,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797308923848"
+            }
+        },
+        "resuelto_en": null,
+        "comentarios": [
+            {
+                "autor": "Usuario Final",
+                "texto": "Se reporta la falla descrita; el equipo no funciona con normalidad.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797294523848"
+                    }
+                }
+            },
+            {
+                "autor": "Tecnico",
+                "texto": "En revision. Se realizan pruebas de diagnostico del componente afectado.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797298123848"
+                    }
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797294523000"
+                    }
+                },
+                "por": "Usuario Final"
+            },
+            {
+                "estado": "En Proceso",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797307124000"
+                    }
+                },
+                "por": "Tecnico"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb017f43492f6f05c619"
+        },
+        "numero": "TCK-0008",
+        "activo_codigo": "ACT-BIB-009",
+        "titulo": "No carga la bateria",
+        "descripcion": "La bateria se descarga aun conectado al cargador.",
+        "prioridad": "Baja",
+        "estado": "En Proceso",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824f"
+        },
+        "tecnico_id": {
+            "$oid": "6b1d9ce6093482db6b21824d"
+        },
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797299923848"
+            }
+        },
+        "sla_horas": 24,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797386323848"
+            }
+        },
+        "resuelto_en": null,
+        "comentarios": [
+            {
+                "autor": "Usuario Final",
+                "texto": "Se reporta la falla descrita; el equipo no funciona con normalidad.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797299923848"
+                    }
+                }
+            },
+            {
+                "autor": "Tecnico",
+                "texto": "En revision. Se realizan pruebas de diagnostico del componente afectado.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797303523848"
+                    }
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797299923000"
+                    }
+                },
+                "por": "Usuario Final"
+            },
+            {
+                "estado": "En Proceso",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797307124000"
+                    }
+                },
+                "por": "Tecnico"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb017f43492f6f05c61a"
+        },
+        "numero": "TCK-0009",
+        "activo_codigo": "ACT-LAB01-045",
+        "titulo": "Lentitud extrema",
+        "descripcion": "Demora minutos en abrir aplicaciones; disco al 100%.",
+        "prioridad": "Media",
+        "estado": "Resuelto",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824e"
+        },
+        "tecnico_id": {
+            "$oid": "6b1d9ce6093482db6b21824c"
+        },
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797271123848"
+            }
+        },
+        "sla_horas": 12,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797314323848"
+            }
+        },
+        "resuelto_en": {
+            "$date": {
+                "$numberLong": "1797278323848"
+            }
+        },
+        "comentarios": [],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797271123000"
+                    }
+                },
+                "por": "Usuario Final"
+            },
+            {
+                "estado": "En Proceso",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797274723000"
+                    }
+                },
+                "por": "Tecnico"
+            },
+            {
+                "estado": "Resuelto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797278323000"
+                    }
+                },
+                "por": "Tecnico"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb027f43492f6f05c61b"
+        },
+        "numero": "TCK-0010",
+        "activo_codigo": "ACT-LAB02-012",
+        "titulo": "Ruido en los ventiladores",
+        "descripcion": "Ventiladores hacen ruido excesivo y el equipo se recalienta.",
+        "prioridad": "Alta",
+        "estado": "Resuelto",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824f"
+        },
+        "tecnico_id": {
+            "$oid": "6b1d9ce6093482db6b21824d"
+        },
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797253123848"
+            }
+        },
+        "sla_horas": 4,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797267523848"
+            }
+        },
+        "resuelto_en": {
+            "$date": {
+                "$numberLong": "1797274723848"
+            }
+        },
+        "comentarios": [
+            {
+                "autor": "Usuario Final",
+                "texto": "Se reporta la falla descrita; el equipo no funciona con normalidad.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797253123848"
+                    }
+                }
+            },
+            {
+                "autor": "Tecnico",
+                "texto": "En revision. Se realizan pruebas de diagnostico del componente afectado.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797256723848"
+                    }
+                }
+            },
+            {
+                "autor": "Tecnico",
+                "texto": "Incidencia resuelta. Se reemplaza/repara el componente y se verifican funciones.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797274723848"
+                    }
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797253123000"
+                    }
+                },
+                "por": "Usuario Final"
+            },
+            {
+                "estado": "En Proceso",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797263923000"
+                    }
+                },
+                "por": "Tecnico"
+            },
+            {
+                "estado": "Resuelto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797274723000"
+                    }
+                },
+                "por": "Tecnico"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb027f43492f6f05c61c"
+        },
+        "numero": "TCK-0011",
+        "activo_codigo": "ACT-AULA1-007",
+        "titulo": "Pantalla con lineas",
+        "descripcion": "Aparecen lineas verticales en la pantalla intermitentemente.",
+        "prioridad": "Crítica",
+        "estado": "Resuelto",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824e"
+        },
+        "tecnico_id": {
+            "$oid": "6b1d9ce6093482db6b21824c"
+        },
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797285523848"
+            }
+        },
+        "sla_horas": 2,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797292723848"
+            }
+        },
+        "resuelto_en": {
+            "$date": {
+                "$numberLong": "1797303523848"
+            }
+        },
+        "comentarios": [
+            {
+                "autor": "Usuario Final",
+                "texto": "Se reporta la falla descrita; el equipo no funciona con normalidad.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797285523848"
+                    }
+                }
+            },
+            {
+                "autor": "Tecnico",
+                "texto": "En revision. Se realizan pruebas de diagnostico del componente afectado.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797289123848"
+                    }
+                }
+            },
+            {
+                "autor": "Tecnico",
+                "texto": "Incidencia resuelta. Se reemplaza/repara el componente y se verifican funciones.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797303523848"
+                    }
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797285523000"
+                    }
+                },
+                "por": "Usuario Final"
+            },
+            {
+                "estado": "En Proceso",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797294523000"
+                    }
+                },
+                "por": "Tecnico"
+            },
+            {
+                "estado": "Resuelto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797303523000"
+                    }
+                },
+                "por": "Tecnico"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb027f43492f6f05c61d"
+        },
+        "numero": "TCK-0012",
+        "activo_codigo": "ACT-AULA2-003",
+        "titulo": "Audio sin sonido",
+        "descripcion": "No se escucha audio por los altavoces; con auriculares si funciona.",
+        "prioridad": "Media",
+        "estado": "Resuelto",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824f"
+        },
+        "tecnico_id": {
+            "$oid": "6b1d9ce6093482db6b21824d"
+        },
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797249523848"
+            }
+        },
+        "sla_horas": 12,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797292723848"
+            }
+        },
+        "resuelto_en": {
+            "$date": {
+                "$numberLong": "1797289123848"
+            }
+        },
+        "comentarios": [],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797249523000"
+                    }
+                },
+                "por": "Usuario Final"
+            },
+            {
+                "estado": "En Proceso",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797269323000"
+                    }
+                },
+                "por": "Tecnico"
+            },
+            {
+                "estado": "Resuelto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797289123000"
+                    }
+                },
+                "por": "Tecnico"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb027f43492f6f05c61e"
+        },
+        "numero": "TCK-0013",
+        "activo_codigo": "ACT-ADM-021",
+        "titulo": "No abre el navegador",
+        "descripcion": "El navegador se cierra inesperadamente al iniciar.",
+        "prioridad": "Baja",
+        "estado": "Cerrado",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824e"
+        },
+        "tecnico_id": {
+            "$oid": "6b1d9ce6093482db6b21824c"
+        },
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797163123848"
+            }
+        },
+        "sla_horas": 24,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797249523848"
+            }
+        },
+        "resuelto_en": {
+            "$date": {
+                "$numberLong": "1797199123848"
+            }
+        },
+        "comentarios": [
+            {
+                "autor": "Usuario Final",
+                "texto": "Se reporta la falla descrita; el equipo no funciona con normalidad.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797163123848"
+                    }
+                }
+            },
+            {
+                "autor": "Tecnico",
+                "texto": "En revision. Se realizan pruebas de diagnostico del componente afectado.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797166723848"
+                    }
+                }
+            },
+            {
+                "autor": "Tecnico",
+                "texto": "Incidencia resuelta. Se reemplaza/repara el componente y se verifican funciones.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797199123848"
+                    }
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797163123000"
+                    }
+                },
+                "por": "Usuario Final"
+            },
+            {
+                "estado": "En Proceso",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797175123000"
+                    }
+                },
+                "por": "Tecnico"
+            },
+            {
+                "estado": "Resuelto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797187123000"
+                    }
+                },
+                "por": "Tecnico"
+            },
+            {
+                "estado": "Cerrado",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797199123000"
+                    }
+                },
+                "por": "Tecnico"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb037f43492f6f05c61f"
+        },
+        "numero": "TCK-0014",
+        "activo_codigo": "ACT-BIB-009",
+        "titulo": "Sobrecalentamiento",
+        "descripcion": "El equipo se apaga por temperatura; pasta termica reseca.",
+        "prioridad": "Media",
+        "estado": "Cerrado",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824f"
+        },
+        "tecnico_id": {
+            "$oid": "6b1d9ce6093482db6b21824d"
+        },
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797199123848"
+            }
+        },
+        "sla_horas": 12,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797242323848"
+            }
+        },
+        "resuelto_en": {
+            "$date": {
+                "$numberLong": "1797263923848"
+            }
+        },
+        "comentarios": [
+            {
+                "autor": "Usuario Final",
+                "texto": "Se reporta la falla descrita; el equipo no funciona con normalidad.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797199123848"
+                    }
+                }
+            },
+            {
+                "autor": "Tecnico",
+                "texto": "En revision. Se realizan pruebas de diagnostico del componente afectado.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797202723848"
+                    }
+                }
+            },
+            {
+                "autor": "Tecnico",
+                "texto": "Incidencia resuelta. Se reemplaza/repara el componente y se verifican funciones.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797263923848"
+                    }
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797199123000"
+                    }
+                },
+                "por": "Usuario Final"
+            },
+            {
+                "estado": "En Proceso",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797220723000"
+                    }
+                },
+                "por": "Tecnico"
+            },
+            {
+                "estado": "Resuelto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797242323000"
+                    }
+                },
+                "por": "Tecnico"
+            },
+            {
+                "estado": "Cerrado",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797263923000"
+                    }
+                },
+                "por": "Tecnico"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb037f43492f6f05c620"
+        },
+        "numero": "TCK-0015",
+        "activo_codigo": "ACT-LAB01-046",
+        "titulo": "No enciende",
+        "descripcion": "No responde al boton de encendido; fuente de poder danada.",
+        "prioridad": "Alta",
+        "estado": "Cerrado",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824e"
+        },
+        "tecnico_id": {
+            "$oid": "6b1d9ce6093482db6b21824c"
+        },
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797217123848"
+            }
+        },
+        "sla_horas": 4,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797231523848"
+            }
+        },
+        "resuelto_en": {
+            "$date": {
+                "$numberLong": "1797227923848"
+            }
+        },
+        "comentarios": [],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797217123000"
+                    }
+                },
+                "por": "Usuario Final"
+            },
+            {
+                "estado": "En Proceso",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797220723000"
+                    }
+                },
+                "por": "Tecnico"
+            },
+            {
+                "estado": "Resuelto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797224323000"
+                    }
+                },
+                "por": "Tecnico"
+            },
+            {
+                "estado": "Cerrado",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797227923000"
+                    }
+                },
+                "por": "Tecnico"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb037f43492f6f05c621"
+        },
+        "numero": "TCK-0016",
+        "activo_codigo": "ACT-LAB02-013",
+        "titulo": "Pantalla azul",
+        "descripcion": "Pantalla azul de la muerte al ejecutar software de diseno.",
+        "prioridad": "Crítica",
+        "estado": "Cerrado",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824f"
+        },
+        "tecnico_id": {
+            "$oid": "6b1d9ce6093482db6b21824d"
+        },
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797278323848"
+            }
+        },
+        "sla_horas": 2,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797285523848"
+            }
+        },
+        "resuelto_en": {
+            "$date": {
+                "$numberLong": "1797283723848"
+            }
+        },
+        "comentarios": [
+            {
+                "autor": "Usuario Final",
+                "texto": "Se reporta la falla descrita; el equipo no funciona con normalidad.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797278323848"
+                    }
+                }
+            },
+            {
+                "autor": "Tecnico",
+                "texto": "En revision. Se realizan pruebas de diagnostico del componente afectado.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797281923848"
+                    }
+                }
+            },
+            {
+                "autor": "Tecnico",
+                "texto": "Incidencia resuelta. Se reemplaza/repara el componente y se verifican funciones.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797283723848"
+                    }
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797278323000"
+                    }
+                },
+                "por": "Usuario Final"
+            },
+            {
+                "estado": "En Proceso",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797280123000"
+                    }
+                },
+                "por": "Tecnico"
+            },
+            {
+                "estado": "Resuelto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797281923000"
+                    }
+                },
+                "por": "Tecnico"
+            },
+            {
+                "estado": "Cerrado",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797283723000"
+                    }
+                },
+                "por": "Tecnico"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb037f43492f6f05c622"
+        },
+        "numero": "TCK-0017",
+        "activo_codigo": "ACT-AULA1-007",
+        "titulo": "Camara no detectada",
+        "descripcion": "La camara web no es reconocida por el sistema.",
+        "prioridad": "Media",
+        "estado": "Abierto",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824e"
+        },
+        "tecnico_id": null,
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797305323848"
+            }
+        },
+        "sla_horas": 12,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797348523848"
+            }
+        },
+        "resuelto_en": null,
+        "comentarios": [
+            {
+                "autor": "Usuario Final",
+                "texto": "Se reporta la falla descrita; el equipo no funciona con normalidad.",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797305323848"
+                    }
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797305323000"
+                    }
+                },
+                "por": "Usuario Final"
+            }
+        ]
+    },
+    {
+        "_id": {
+            "$oid": "6b20bb037f43492f6f05c623"
+        },
+        "numero": "TCK-0018",
+        "activo_codigo": "ACT-AULA2-003",
+        "titulo": "Puerto USB suelto",
+        "descripcion": "El puerto USB frontal hace mal contacto; no carga dispositivos.",
+        "prioridad": "Alta",
+        "estado": "En Proceso",
+        "reportado_por": {
+            "$oid": "6b1d9ce7093482db6b21824f"
+        },
+        "tecnico_id": {
+            "$oid": "6b1d9ce6093482db6b21824d"
+        },
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797296323848"
+            }
+        },
+        "sla_horas": 4,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797310723848"
+            }
+        },
+        "resuelto_en": null,
+        "comentarios": [],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797296323000"
+                    }
+                },
+                "por": "Usuario Final"
+            },
+            {
+                "estado": "En Proceso",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797307124000"
+                    }
+                },
+                "por": "Tecnico"
+            }
+        ]
+    }
+]

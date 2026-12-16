@@ -3,9 +3,14 @@
 
 const alerta = document.getElementById('alerta');
 
+// pagina a la que se vuelve despues del login (ej. movil.html?codigo=... al escanear un QR).
+// Solo se aceptan paginas .html del mismo sistema, para no redirigir a otro sitio.
+const volver = new URLSearchParams(window.location.search).get('volver') || '';
+const destino = /^[a-z_]+\.html(\?[\w=&%.-]*)?$/i.test(volver) ? volver : 'panel.html';
+
 // si ya hay una sesion abierta, vamos directo al panel
 fetch('api/auth.php')
-    .then(res => { if (res.ok) window.location.href = 'panel.html'; })
+    .then(res => { if (res.ok) window.location.href = destino; })
     .catch(() => {});
 
 document.getElementById('formLogin').addEventListener('submit', async (e) => {
@@ -28,7 +33,7 @@ document.getElementById('formLogin').addEventListener('submit', async (e) => {
 
         if (res.ok) {
             // el mismo panel muestra distintas opciones segun el rol
-            window.location.href = 'panel.html';
+            window.location.href = destino;
         } else {
             mostrarError(data.mensaje || 'No se pudo iniciar sesión');
         }

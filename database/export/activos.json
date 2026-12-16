@@ -1,0 +1,206 @@
+[
+    {
+        "_id": {
+            "$oid": "6b2094cc85bd3c94d78d9836"
+        },
+        "codigo": "ACT-LAB01-045",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797297356508"
+            }
+        },
+        "estado": "Operativo",
+        "marca": "Dell",
+        "modelo": "OptiPlex 7090",
+        "serie": "5CD1234A45",
+        "tipo": "Computadora",
+        "ubicacion": "Laboratorio 1"
+    },
+    {
+        "_id": {
+            "$oid": "6b2094cc85bd3c94d78d9837"
+        },
+        "codigo": "ACT-LAB01-046",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797297356652"
+            }
+        },
+        "estado": "Operativo",
+        "marca": "Dell",
+        "modelo": "OptiPlex 7090",
+        "serie": "5CD1234A46",
+        "tipo": "Computadora",
+        "ubicacion": "Laboratorio 1"
+    },
+    {
+        "_id": {
+            "$oid": "6b2094cc85bd3c94d78d9838"
+        },
+        "codigo": "ACT-LAB01-047",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797297356798"
+            }
+        },
+        "estado": "Operativo",
+        "marca": "Dell",
+        "modelo": "OptiPlex 7090",
+        "serie": "5CD1234A47",
+        "tipo": "Computadora",
+        "ubicacion": "Laboratorio 1"
+    },
+    {
+        "_id": {
+            "$oid": "6b2094cc85bd3c94d78d9839"
+        },
+        "codigo": "ACT-LAB02-012",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797297356947"
+            }
+        },
+        "estado": "Operativo",
+        "marca": "HP",
+        "modelo": "ProDesk 400 G7",
+        "serie": "MXL2210B12",
+        "tipo": "Computadora",
+        "ubicacion": "Laboratorio 2"
+    },
+    {
+        "_id": {
+            "$oid": "6b2094cc85bd3c94d78d983a"
+        },
+        "codigo": "ACT-LAB02-013",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797297357101"
+            }
+        },
+        "estado": "Operativo",
+        "marca": "HP",
+        "modelo": "ProDesk 400 G7",
+        "serie": "MXL2210B13",
+        "tipo": "Computadora",
+        "ubicacion": "Laboratorio 2"
+    },
+    {
+        "_id": {
+            "$oid": "6b2094cd85bd3c94d78d983b"
+        },
+        "codigo": "ACT-LAB02-014",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797297357247"
+            }
+        },
+        "estado": "Operativo",
+        "marca": "Samsung",
+        "modelo": "S24R350 24\"",
+        "serie": "ZZ7H900314",
+        "tipo": "Monitor",
+        "ubicacion": "Laboratorio 2"
+    },
+    {
+        "_id": {
+            "$oid": "6b2094cd85bd3c94d78d983c"
+        },
+        "codigo": "ACT-AULA1-007",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797297357391"
+            }
+        },
+        "estado": "En reparacion",
+        "marca": "Epson",
+        "modelo": "PowerLite X49",
+        "serie": "X5LK7700P7",
+        "tipo": "Proyector",
+        "ubicacion": "Aula 1"
+    },
+    {
+        "_id": {
+            "$oid": "6b2094cd85bd3c94d78d983d"
+        },
+        "codigo": "ACT-AULA2-003",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797297357538"
+            }
+        },
+        "estado": "Operativo",
+        "marca": "Lenovo",
+        "modelo": "ThinkCentre M70q",
+        "serie": "PC2NB0A3",
+        "tipo": "Computadora",
+        "ubicacion": "Aula 2"
+    },
+    {
+        "_id": {
+            "$oid": "6b2094cd85bd3c94d78d983e"
+        },
+        "codigo": "ACT-ADM-021",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797297357683"
+            }
+        },
+        "estado": "Operativo",
+        "marca": "HP",
+        "modelo": "LaserJet Pro M404dn",
+        "serie": "PHBQ921021",
+        "tipo": "Impresora",
+        "ubicacion": "Administracion"
+    },
+    {
+        "_id": {
+            "$oid": "6b2094cd85bd3c94d78d983f"
+        },
+        "codigo": "ACT-ADM-022",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797297357829"
+            }
+        },
+        "estado": "Operativo",
+        "marca": "HP",
+        "modelo": "ProBook 450 G9",
+        "serie": "5CG3301022",
+        "tipo": "Laptop",
+        "ubicacion": "Administracion"
+    },
+    {
+        "_id": {
+            "$oid": "6b2094cd85bd3c94d78d9840"
+        },
+        "codigo": "ACT-BIB-009",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797297357973"
+            }
+        },
+        "estado": "Operativo",
+        "marca": "Lenovo",
+        "modelo": "ThinkPad E14",
+        "serie": "PF3XK0B9",
+        "tipo": "Laptop",
+        "ubicacion": "Biblioteca"
+    },
+    {
+        "_id": {
+            "$oid": "6b2094cd85bd3c94d78d9841"
+        },
+        "codigo": "ACT-RED-001",
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797297358118"
+            }
+        },
+        "estado": "Operativo",
+        "marca": "Cisco",
+        "modelo": "Catalyst 2960 24 puertos",
+        "serie": "FOC1932X01",
+        "tipo": "Red",
+        "ubicacion": "Cuarto de redes"
+    }
+]

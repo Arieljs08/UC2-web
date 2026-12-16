@@ -67,6 +67,17 @@ document.getElementById('buscador').addEventListener('input', e => {
     pausa = setTimeout(() => cargarActivos(e.target.value.trim()), 300);
 });
 
+// ---------------------------------------------------------------- escaneo rapido (modulo C)
+// El lector QR funciona como teclado: escribe el contenido del QR y envia Enter.
+// El QR puede traer la URL completa (.../movil.html?codigo=ACT-...) o solo el codigo.
+document.getElementById('formEscaneo').addEventListener('submit', e => {
+    e.preventDefault();
+    const leido = document.getElementById('campoEscaneo').value.trim();
+    const codigo = (leido.match(/ACT-[A-Z0-9]+-\d{3}/i) || [''])[0].toUpperCase();
+    if (!codigo) return mostrarAlerta('El texto escaneado no contiene un código de activo', 'danger');
+    window.location.href = `movil.html?codigo=${encodeURIComponent(codigo)}`;
+});
+
 // ---------------------------------------------------------------- crear / editar
 document.getElementById('btnNuevo').addEventListener('click', () => {
     codigoEditando = null;

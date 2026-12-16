@@ -3,7 +3,6 @@
 
 # datos privados (usuario y clave de MongoDB Atlas)
 .env
-composer.lock
 
 # archivos temporales
 *.log

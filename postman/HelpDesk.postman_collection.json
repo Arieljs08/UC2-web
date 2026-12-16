@@ -1,0 +1,1123 @@
+{
+  "info": {
+    "_postman_id": "a7b8c9d0-1234-4e5f-9a0b-1c2d3e4f5a6b",
+    "name": "HelpDesk ESPE - API REST",
+    "description": "Colección de endpoints REST del sistema HelpDesk ESPE (Módulos A, B, C, D y E). Ejecutar primero 'POST /api/auth.php - Login Admin' para que Postman guarde la cookie PHPSESSID.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8080/espe/helpdesk",
+      "type": "string"
+    },
+    {
+      "key": "activo_codigo",
+      "value": "ACT-ADM-021",
+      "type": "string"
+    },
+    {
+      "key": "ticket_id",
+      "value": "6b20bb037f43492f6f05c622",
+      "type": "string"
+    },
+    {
+      "key": "ticket_cerrado_id",
+      "value": "6b20bb037f43492f6f05c621",
+      "type": "string"
+    },
+    {
+      "key": "created_ticket_id",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "tecnico_id",
+      "value": "6b1d9ce6093482db6b21824b",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "0. Estado",
+      "item": [
+        {
+          "name": "GET /api/estado.php - Estado de conexión (200)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/estado.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "estado.php"
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "1. Auth",
+      "item": [
+        {
+          "name": "POST /api/auth.php - Login Admin (200)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/auth.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "auth.php"
+              ]
+            },
+            "description": "Inicia sesión y guarda la cookie PHPSESSID en Postman.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"admin@espe.edu.ec\",\n  \"password\": \"Admin123\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', function () { pm.response.to.have.status(200); });",
+                  "var json = pm.response.json();",
+                  "if (json.usuario && json.usuario.id) { pm.collectionVariables.set('tecnico_id', json.usuario.id); }"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "GET /api/auth.php - Sesión actual (200)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/auth.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "auth.php"
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/auth.php - Error 400 (datos incompletos)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/auth.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "auth.php"
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"\",\n  \"password\": \"\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/auth.php - Error 401 (credenciales incorrectas)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/auth.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "auth.php"
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"admin@espe.edu.ec\",\n  \"password\": \"Incorrecta999\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /api/auth.php - Cerrar sesión (200)",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/auth.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "auth.php"
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/auth.php - Error 401 (sin sesión activa)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/auth.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "auth.php"
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "2. Activos",
+      "item": [
+        {
+          "name": "GET /api/activos.php - Listar activos (200)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/activos.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "activos.php"
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/activos.php?buscar=ADM - Filtrar activos (200)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/activos.php?buscar=ADM",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "activos.php"
+              ],
+              "query": [
+                {
+                  "key": "buscar",
+                  "value": "ADM"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/activos.php?codigo=... - Detalle e historial (200)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/activos.php?codigo={{activo_codigo}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "activos.php"
+              ],
+              "query": [
+                {
+                  "key": "codigo",
+                  "value": "{{activo_codigo}}"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/activos.php - Error 404 (no encontrado)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/activos.php?codigo=ACT-NOEXISTE-999",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "activos.php"
+              ],
+              "query": [
+                {
+                  "key": "codigo",
+                  "value": "ACT-NOEXISTE-999"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/activos.php - Crear activo (201)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/activos.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "activos.php"
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"ACT-TEST-999\",\n  \"tipo\": \"Laptop\",\n  \"marca\": \"Dell\",\n  \"modelo\": \"Latitude 5430\",\n  \"serie\": \"SN-TEST-999\",\n  \"ubicacion\": \"Laboratorio 1\",\n  \"estado\": \"Operativo\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/activos.php - Error 400 (código inválido)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/activos.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "activos.php"
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"INVALIDO\",\n  \"tipo\": \"Laptop\",\n  \"marca\": \"Dell\",\n  \"modelo\": \"Latitude 5430\",\n  \"ubicacion\": \"Laboratorio 1\",\n  \"estado\": \"Operativo\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/activos.php - Error 409 (código duplicado)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/activos.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "activos.php"
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"{{activo_codigo}}\",\n  \"tipo\": \"Laptop\",\n  \"marca\": \"Dell\",\n  \"modelo\": \"Latitude 5430\",\n  \"ubicacion\": \"Laboratorio 1\",\n  \"estado\": \"Operativo\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PUT /api/activos.php - Editar activo (200)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/activos.php?codigo=ACT-TEST-999",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "activos.php"
+              ],
+              "query": [
+                {
+                  "key": "codigo",
+                  "value": "ACT-TEST-999"
+                }
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"estado\": \"En reparacion\",\n  \"ubicacion\": \"Taller TI\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /api/activos.php - Error 409 (activo con tickets)",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/activos.php?codigo={{activo_codigo}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "activos.php"
+              ],
+              "query": [
+                {
+                  "key": "codigo",
+                  "value": "{{activo_codigo}}"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /api/activos.php - Eliminar activo sin tickets (200)",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/activos.php?codigo=ACT-TEST-999",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "activos.php"
+              ],
+              "query": [
+                {
+                  "key": "codigo",
+                  "value": "ACT-TEST-999"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "3. QR",
+      "item": [
+        {
+          "name": "GET /api/qr.php - Imagen PNG del QR (200)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/qr.php?codigo={{activo_codigo}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "qr.php"
+              ],
+              "query": [
+                {
+                  "key": "codigo",
+                  "value": "{{activo_codigo}}"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/qr.php - Descargar QR PNG (200)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/qr.php?codigo={{activo_codigo}}&descargar=1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "qr.php"
+              ],
+              "query": [
+                {
+                  "key": "codigo",
+                  "value": "{{activo_codigo}}"
+                },
+                {
+                  "key": "descargar",
+                  "value": "1"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/qr.php - Error 400 (falta código)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/qr.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "qr.php"
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/qr.php - Error 404 (activo no encontrado)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/qr.php?codigo=ACT-NOEXISTE-999",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "qr.php"
+              ],
+              "query": [
+                {
+                  "key": "codigo",
+                  "value": "ACT-NOEXISTE-999"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "4. Tickets",
+      "item": [
+        {
+          "name": "GET /api/tickets.php - Listar tickets con semáforo SLA (200)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/tickets.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "tickets.php"
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/tickets.php?id=... - Ver un ticket (200)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/tickets.php?id={{ticket_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "tickets.php"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "{{ticket_id}}"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/tickets.php - Error 400 (ID inválido)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/tickets.php?id=invalido",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "tickets.php"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "invalido"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/tickets.php - Error 404 (ticket no encontrado)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/tickets.php?id=000000000000000000000000",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "tickets.php"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "000000000000000000000000"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/tickets.php - Crear ticket (201)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/tickets.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "tickets.php"
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"activo_codigo\": \"{{activo_codigo}}\",\n  \"titulo\": \"Prueba desde Postman\",\n  \"descripcion\": \"El equipo presenta lentitud al iniciar.\",\n  \"prioridad\": \"Media\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 201', function () { pm.response.to.have.status(201); });",
+                  "var json = pm.response.json();",
+                  "if (json._id) { pm.collectionVariables.set('created_ticket_id', json._id); }"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "POST /api/tickets.php - Error 400 (prioridad inválida)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/tickets.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "tickets.php"
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"activo_codigo\": \"{{activo_codigo}}\",\n  \"titulo\": \"Prueba error\",\n  \"descripcion\": \"Prioridad invalida\",\n  \"prioridad\": \"Urgente\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /api/tickets.php - Cambiar estado y técnico (200)",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/tickets.php?id={{created_ticket_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "tickets.php"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "{{created_ticket_id}}"
+                }
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"estado\": \"En Proceso\",\n  \"tecnico_id\": \"{{tecnico_id}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /api/tickets.php - Eliminar ticket de prueba (200)",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/tickets.php?id={{created_ticket_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "tickets.php"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "{{created_ticket_id}}"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "5. Comentarios",
+      "item": [
+        {
+          "name": "POST /api/comentarios.php - Agregar comentario (201)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/comentarios.php?ticket={{ticket_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "comentarios.php"
+              ],
+              "query": [
+                {
+                  "key": "ticket",
+                  "value": "{{ticket_id}}"
+                }
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"texto\": \"Revisión inicial realizada desde Postman.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/comentarios.php - Error 400 (texto vacío)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/comentarios.php?ticket={{ticket_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "comentarios.php"
+              ],
+              "query": [
+                {
+                  "key": "ticket",
+                  "value": "{{ticket_id}}"
+                }
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"texto\": \"\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/comentarios.php - Error 404 (ticket no encontrado)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/comentarios.php?ticket=000000000000000000000000",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "comentarios.php"
+              ],
+              "query": [
+                {
+                  "key": "ticket",
+                  "value": "000000000000000000000000"
+                }
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"texto\": \"Comentario a ticket inexistente\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "6. Dashboard",
+      "item": [
+        {
+          "name": "GET /api/dashboard.php - Métricas y agregaciones (200)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/dashboard.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "dashboard.php"
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "7. Acta PDF",
+      "item": [
+        {
+          "name": "GET /api/acta_pdf.php - Generar PDF ticket cerrado (200)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/acta_pdf.php?id={{ticket_cerrado_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "acta_pdf.php"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "{{ticket_cerrado_id}}"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/acta_pdf.php - Error 409 (ticket no Cerrado)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/acta_pdf.php?id={{ticket_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "acta_pdf.php"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "{{ticket_id}}"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/acta_pdf.php - Error 400 (ID inválido)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/acta_pdf.php?id=invalido",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "acta_pdf.php"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "invalido"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/acta_pdf.php - Error 404 (ticket no encontrado)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/acta_pdf.php?id=000000000000000000000000",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "acta_pdf.php"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "000000000000000000000000"
+                }
+              ]
+            },
+            "description": ""
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

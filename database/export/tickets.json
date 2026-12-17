@@ -1220,5 +1220,87 @@
                 "por": "Tecnico"
             }
         ]
+    },
+    {
+        "_id": {
+            "$oid": "6b2326cc36d48b51a20223f6"
+        },
+        "numero": "TCK-0019",
+        "activo_codigo": "ACT-ADM-021",
+        "titulo": "No enciende la plantilla",
+        "descripcion": "Eksksjsj",
+        "prioridad": "Alta",
+        "estado": "Cerrado",
+        "reportado_por": {
+            "$oid": "6b1d9ce6093482db6b21824c"
+        },
+        "tecnico_id": {
+            "$oid": "6b1d9ce6093482db6b21824c"
+        },
+        "creado_en": {
+            "$date": {
+                "$numberLong": "1797465804668"
+            }
+        },
+        "sla_horas": 4,
+        "fecha_limite": {
+            "$date": {
+                "$numberLong": "1797480204000"
+            }
+        },
+        "resuelto_en": {
+            "$date": {
+                "$numberLong": "1797465878696"
+            }
+        },
+        "comentarios": [
+            {
+                "autor": "Ariel Juarez",
+                "texto": "ddd",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797465886663"
+                    }
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado": "Abierto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797465804668"
+                    }
+                },
+                "por": "Ariel Juarez"
+            },
+            {
+                "estado": "En Proceso",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797465844331"
+                    }
+                },
+                "por": "Ariel Juarez"
+            },
+            {
+                "estado": "Resuelto",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797465878696"
+                    }
+                },
+                "por": "Ariel Juarez"
+            },
+            {
+                "estado": "Cerrado",
+                "fecha": {
+                    "$date": {
+                        "$numberLong": "1797465945040"
+                    }
+                },
+                "por": "Ariel Juarez"
+            }
+        ]
     }
 ]

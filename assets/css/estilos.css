@@ -1,22 +1,94 @@
-/* colores institucionales ESPE */
+/* assets/css/estilos.css
+   Estilo del sistema: Bootstrap 5 con una paleta de azules y coral.
+   Se cambian las variables de color de Bootstrap para que los componentes
+   normales (botones, enlaces, foco de formularios) usen el azul. */
+
 :root {
-    --espe-verde: #00703c;
-    --espe-verde-oscuro: #005a2b;
+    --azul-oscuro: #0b2545;   /* barra superior y cabeceras */
+    --azul: #13315c;          /* botones y acentos */
+    --azul-medio: #4f83cc;    /* resueltos / cumplidos */
+    --azul-gris: #8da9c4;     /* en proceso */
+    --coral: #ef7b6c;         /* abiertos / incumplidos */
+    --azul-claro: #eaf0f7;
+
+    --bs-primary: #13315c;
+    --bs-primary-rgb: 19, 49, 92;
+    --bs-link-color: #13315c;
+    --bs-link-color-rgb: 19, 49, 92;
+    --bs-link-hover-color: #0b2545;
+    --bs-link-hover-color-rgb: 11, 37, 69;
 }
 
-body { background: #f3f5f4; }
+body { background: #f5f7fa; }
 
-.btn-espe { background: var(--espe-verde); border-color: var(--espe-verde); color: #fff; }
-.btn-espe:hover { background: var(--espe-verde-oscuro); border-color: var(--espe-verde-oscuro); color: #fff; }
+/* colores propios usados en las paginas */
+.bg-espe   { background-color: var(--azul-oscuro) !important; }
+.text-espe { color: var(--azul) !important; }
 
-.bg-espe { background: var(--espe-verde) !important; }
-.text-espe { color: var(--espe-verde) !important; }
+/* botones (btn-espe y btn-primary se ven igual) */
+.btn-espe,
+.btn-primary {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: #13315c;
+    --bs-btn-border-color: #13315c;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #0b2545;
+    --bs-btn-hover-border-color: #0b2545;
+    --bs-btn-focus-shadow-rgb: 19, 49, 92;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #081c35;
+    --bs-btn-active-border-color: #081c35;
+    --bs-btn-disabled-bg: #13315c;
+    --bs-btn-disabled-border-color: #13315c;
+}
 
-/* pantalla de login */
-.login-fondo { min-height: 100vh; background: linear-gradient(135deg, var(--espe-verde-oscuro), #0b3d24); }
-.login-tarjeta { max-width: 400px; width: 100%; border: 0; border-radius: 14px; }
+/* foco de los campos de formulario en azul */
+.form-control:focus,
+.form-select:focus {
+    border-color: #8da9c4;
+    box-shadow: 0 0 0 .25rem rgba(19, 49, 92, .2);
+}
+.form-check-input:checked { background-color: #13315c; border-color: #13315c; }
 
-/* tarjetas de modulos en el panel */
-.modulo { border: 0; border-radius: 12px; transition: transform .15s; }
-.modulo:hover { transform: translateY(-3px); }
-.modulo .icono { font-size: 2rem; color: var(--espe-verde); }
+/* tarjetas: borde normal de Bootstrap */
+.card.border-0 { border: var(--bs-border-width) solid var(--bs-border-color) !important; }
+
+/* barra superior */
+.navbar.bg-espe { border-bottom: 3px solid var(--azul); }
+.navbar-brand .bi { margin-right: .35rem; }
+
+/* login: fondo gris claro y tarjeta con franja azul arriba */
+.login-fondo { min-height: 100vh; background: #e9edf2; }
+.login-tarjeta { max-width: 400px; width: 100%; border-top: 4px solid var(--azul) !important; }
+
+/* tarjetas de los modulos en el panel */
+.modulo { border-left: 4px solid var(--azul) !important; }
+.modulo:hover { background-color: var(--azul-claro); }
+.modulo .icono { font-size: 1.75rem; color: var(--azul); }
+
+/* encabezados de tablas */
+.table > thead th { white-space: nowrap; }
+
+/* dashboard: tarjetas con cabecera oscura e iconos en circulo */
+.tarjeta-dash { border: 0; border-radius: 6px; overflow: hidden; box-shadow: 0 1px 3px rgba(0, 0, 0, .08); }
+.tarjeta-dash > .card-header {
+    background: var(--azul-oscuro); color: #fff; border: 0;
+    text-transform: uppercase; font-weight: 600; font-size: .8rem; letter-spacing: .05em;
+}
+.tarjeta-dash > .card-header.acento { background: var(--azul); }
+.tarjeta-dash .h3 { color: var(--azul-oscuro); }
+.icono-circulo {
+    width: 44px; height: 44px; border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center; font-size: 1.2rem;
+}
+.icono-circulo.oscuro    { background: var(--azul-oscuro); color: #fff; }
+.icono-circulo.pendiente { background: var(--coral); color: #fff; }
+.icono-circulo.resuelto  { background: var(--azul-medio); color: #fff; }
+
+/* alto de los graficos: se ajusta a la pantalla para que el dashboard entre sin scroll */
+.alto-grafico {
+    position: relative;
+    height: calc(100vh - 345px);
+    min-height: 220px;
+    max-height: 420px;
+}

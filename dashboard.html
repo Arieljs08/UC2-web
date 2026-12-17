@@ -20,8 +20,8 @@
     </div>
 </nav>
 
-<main class="container py-4">
-    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+<main class="container py-3">
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
         <h1 class="h4 fw-bold mb-0"><i class="bi bi-bar-chart-line text-espe me-2"></i>Dashboard de Métricas y SLA</h1>
         <button id="btnActualizar" class="btn btn-outline-secondary btn-sm">
             <i class="bi bi-arrow-clockwise me-1"></i>Actualizar
@@ -31,36 +31,40 @@
     <div id="alerta" class="alert alert-danger d-none"></div>
 
     <!-- Tarjetas de resumen -->
-    <div class="row g-3 mb-4">
+    <div class="row g-3 mb-3">
         <div class="col-6 col-md-3">
-            <div class="card border-0 shadow-sm h-100">
-                <div class="card-body">
-                    <div class="small text-muted">Total tickets</div>
+            <div class="card tarjeta-dash h-100">
+                <div class="card-header">Total tickets</div>
+                <div class="card-body d-flex justify-content-between align-items-center">
                     <div class="h3 fw-bold mb-0" id="kpiTotal">—</div>
+                    <span class="icono-circulo oscuro"><i class="bi bi-ticket-detailed"></i></span>
                 </div>
             </div>
         </div>
         <div class="col-6 col-md-3">
-            <div class="card border-0 shadow-sm h-100">
-                <div class="card-body">
-                    <div class="small text-muted">Abiertos / En Proceso</div>
-                    <div class="h3 fw-bold text-warning mb-0" id="kpiAbiertos">—</div>
+            <div class="card tarjeta-dash h-100">
+                <div class="card-header">Abiertos / En Proceso</div>
+                <div class="card-body d-flex justify-content-between align-items-center">
+                    <div class="h3 fw-bold mb-0" id="kpiAbiertos">—</div>
+                    <span class="icono-circulo pendiente"><i class="bi bi-hourglass-split"></i></span>
                 </div>
             </div>
         </div>
         <div class="col-6 col-md-3">
-            <div class="card border-0 shadow-sm h-100">
-                <div class="card-body">
-                    <div class="small text-muted">Resueltos / Cerrados</div>
-                    <div class="h3 fw-bold text-success mb-0" id="kpiResueltos">—</div>
+            <div class="card tarjeta-dash h-100">
+                <div class="card-header">Resueltos / Cerrados</div>
+                <div class="card-body d-flex justify-content-between align-items-center">
+                    <div class="h3 fw-bold mb-0" id="kpiResueltos">—</div>
+                    <span class="icono-circulo resuelto"><i class="bi bi-check2"></i></span>
                 </div>
             </div>
         </div>
         <div class="col-6 col-md-3">
-            <div class="card border-0 shadow-sm h-100">
-                <div class="card-body">
-                    <div class="small text-muted">Cumplimiento SLA</div>
-                    <div class="h3 fw-bold text-espe mb-0" id="kpiSla">—</div>
+            <div class="card tarjeta-dash h-100">
+                <div class="card-header">Cumplimiento SLA</div>
+                <div class="card-body d-flex justify-content-between align-items-center">
+                    <div class="h3 fw-bold mb-0" id="kpiSla">—</div>
+                    <span class="icono-circulo oscuro"><i class="bi bi-speedometer2"></i></span>
                 </div>
             </div>
         </div>
@@ -68,31 +72,31 @@
 
     <!-- 3 Graficos con Chart.js -->
     <div class="row g-3">
-        <div class="col-lg-5">
-            <div class="card border-0 shadow-sm h-100">
+        <div class="col-lg-4">
+            <div class="card tarjeta-dash h-100">
+                <div class="card-header acento">Tickets por estado</div>
                 <div class="card-body">
-                    <h2 class="h6 fw-bold mb-3">Tickets por estado</h2>
-                    <div style="position: relative; height: 280px;">
+                    <div class="alto-grafico">
                         <canvas id="grafEstado"></canvas>
                     </div>
                 </div>
             </div>
         </div>
-        <div class="col-lg-7">
-            <div class="card border-0 shadow-sm h-100">
+        <div class="col-lg-4">
+            <div class="card tarjeta-dash h-100">
+                <div class="card-header">Tickets atendidos por técnico</div>
                 <div class="card-body">
-                    <h2 class="h6 fw-bold mb-3">Tickets atendidos por técnico</h2>
-                    <div style="position: relative; height: 280px;">
+                    <div class="alto-grafico">
                         <canvas id="grafTecnico"></canvas>
                     </div>
                 </div>
             </div>
         </div>
-        <div class="col-12">
-            <div class="card border-0 shadow-sm">
+        <div class="col-lg-4">
+            <div class="card tarjeta-dash h-100">
+                <div class="card-header">Cumplimiento de SLA por semana</div>
                 <div class="card-body">
-                    <h2 class="h6 fw-bold mb-3">Cumplimiento de SLA por semana</h2>
-                    <div style="position: relative; height: 300px;">
+                    <div class="alto-grafico">
                         <canvas id="grafSla"></canvas>
                     </div>
                 </div>

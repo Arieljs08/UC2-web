@@ -63,8 +63,8 @@ Ejecutar los scripts en orden desde la raiz del proyecto (primero usuarios y act
 | Nombre                | Correo                 | Contrasena   | Rol       | Cargo         |
 | --------------------- | ---------------------- | ------------ | --------- | ------------- |
 | Administrador General | `admin@espe.edu.ec`    | `Admin123`   | `admin`   | Administrador |
-| Juan Perez            | `jperez@espe.edu.ec`   | `Tecnico123` | `admin`   | Tecnico       |
-| Maria Lopez           | `mlopez@espe.edu.ec`   | `Tecnico123` | `admin`   | Tecnico       |
+| Ariel Juarez          | `ajuarez@espe.edu.ec`  | `Tecnico123` | `admin`   | Tecnico       |
+| Daniel Estrella       | `destrella@espe.edu.ec`| `Tecnico123` | `admin`   | Tecnico       |
 | Ana Torres            | `atorres@espe.edu.ec`  | `Usuario123` | `usuario` | Docente       |
 | Carlos Ruiz           | `cruiz@espe.edu.ec`    | `Usuario123` | `usuario` | Estudiante    |
 

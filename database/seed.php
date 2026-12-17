@@ -26,8 +26,8 @@ $usuarios->createIndex(['email' => 1], ['unique' => true]);
 
 $lista = [
     ['nombre' => 'Administrador General', 'email' => 'admin@espe.edu.ec',   'clave' => 'Admin123',   'rol' => 'admin',   'cargo' => 'Administrador'],
-    ['nombre' => 'Juan Perez',            'email' => 'jperez@espe.edu.ec',  'clave' => 'Tecnico123', 'rol' => 'admin',   'cargo' => 'Tecnico'],
-    ['nombre' => 'Maria Lopez',           'email' => 'mlopez@espe.edu.ec',  'clave' => 'Tecnico123', 'rol' => 'admin',   'cargo' => 'Tecnico'],
+    ['nombre' => 'Ariel Juarez',          'email' => 'ajuarez@espe.edu.ec', 'clave' => 'Tecnico123', 'rol' => 'admin',   'cargo' => 'Tecnico'],
+    ['nombre' => 'Daniel Estrella',       'email' => 'destrella@espe.edu.ec','clave' => 'Tecnico123', 'rol' => 'admin',   'cargo' => 'Tecnico'],
     ['nombre' => 'Ana Torres',            'email' => 'atorres@espe.edu.ec', 'clave' => 'Usuario123', 'rol' => 'usuario', 'cargo' => 'Docente'],
     ['nombre' => 'Carlos Ruiz',           'email' => 'cruiz@espe.edu.ec',   'clave' => 'Usuario123', 'rol' => 'usuario', 'cargo' => 'Estudiante'],
 ];

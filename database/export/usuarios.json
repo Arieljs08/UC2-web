@@ -19,7 +19,7 @@
         "_id": {
             "$oid": "6b1d9ce6093482db6b21824c"
         },
-        "email": "jperez@espe.edu.ec",
+        "email": "ajuarez@espe.edu.ec",
         "activo": true,
         "cargo": "Tecnico",
         "creado_en": {
@@ -27,7 +27,7 @@
                 "$numberLong": "1797102822582"
             }
         },
-        "nombre": "Juan Perez",
+        "nombre": "Ariel Juarez",
         "password": "$2y$12$xKH.A5p5lQ9I5Pzcky/xLuBuLXGouy4osMQiGu.x2EABfFrQ.6J9i",
         "rol": "admin"
     },
@@ -35,7 +35,7 @@
         "_id": {
             "$oid": "6b1d9ce6093482db6b21824d"
         },
-        "email": "mlopez@espe.edu.ec",
+        "email": "destrella@espe.edu.ec",
         "activo": true,
         "cargo": "Tecnico",
         "creado_en": {
@@ -43,7 +43,7 @@
                 "$numberLong": "1797102822924"
             }
         },
-        "nombre": "Maria Lopez",
+        "nombre": "Daniel Estrella",
         "password": "$2y$12$isr4tROhVoyDpC9nt4CLBeHqmxVb4yNGSVvx65XKi/gWX.pWEiQY2",
         "rol": "admin"
     },

@@ -40,8 +40,8 @@ $reporteros = [
     buscarUsuario($usuarios, 'cruiz@espe.edu.ec'),
 ];
 $tecnicos = [
-    buscarUsuario($usuarios, 'jperez@espe.edu.ec'),
-    buscarUsuario($usuarios, 'mlopez@espe.edu.ec'),
+    buscarUsuario($usuarios, 'ajuarez@espe.edu.ec'),
+    buscarUsuario($usuarios, 'destrella@espe.edu.ec'),
 ];
 
 // filtrar los que existan

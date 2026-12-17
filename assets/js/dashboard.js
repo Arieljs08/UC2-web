@@ -34,10 +34,10 @@ async function verificarSesion() {
 
 function coloresPorEstado(estados) {
     const mapa = {
-        'Abierto': '#dc3545',
-        'En Proceso': '#ffc107',
-        'Resuelto': '#0d6efd',
-        'Cerrado': '#198754',
+        'Abierto': '#ef7b6c',
+        'En Proceso': '#8da9c4',
+        'Resuelto': '#4f83cc',
+        'Cerrado': '#0b2545',
     };
     return estados.map(e => mapa[e] || '#6c757d');
 }
@@ -56,14 +56,16 @@ function renderEstado(porEstado) {
             datasets: [{
                 data: values,
                 backgroundColor: coloresPorEstado(labels),
-                borderWidth: 1,
+                borderColor: '#fff',
+                borderWidth: 3,
             }],
         },
         options: {
             responsive: true,
             maintainAspectRatio: false,
+            cutout: '65%',
             plugins: {
-                legend: { position: 'bottom' },
+                legend: { position: 'bottom', labels: { usePointStyle: true } },
             },
         },
     });
@@ -80,14 +82,16 @@ function renderTecnico(porTecnico) {
             datasets: [{
                 label: 'Tickets resueltos / cerrados',
                 data: porTecnico.map(i => i.total),
-                backgroundColor: '#00703c',
-                borderRadius: 4,
+                backgroundColor: '#13315c',
+                borderRadius: 6,
+                maxBarThickness: 55,
             }],
         },
         options: {
             responsive: true,
             maintainAspectRatio: false,
             scales: {
+                x: { grid: { display: false } },
                 y: { beginAtZero: true, ticks: { precision: 0 } },
             },
             plugins: {
@@ -109,14 +113,16 @@ function renderSlaSemanal(slaSemanal) {
                 {
                     label: 'Cumplidos',
                     data: slaSemanal.map(i => i.cumplidos),
-                    backgroundColor: '#198754',
-                    borderRadius: 4,
+                    backgroundColor: '#4f83cc',
+                    borderRadius: 3,
+                    maxBarThickness: 40,
                 },
                 {
                     label: 'Incumplidos',
                     data: slaSemanal.map(i => i.incumplidos),
-                    backgroundColor: '#dc3545',
-                    borderRadius: 4,
+                    backgroundColor: '#ef7b6c',
+                    borderRadius: 3,
+                    maxBarThickness: 40,
                 },
             ],
         },
